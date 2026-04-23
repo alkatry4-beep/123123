@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Phaze Menu</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+/* 🔥 مهم: بدون خلفية */
+body {
+    background: transparent;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* 🔥 المنيو يمين */
+.phaze-menu {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 400px;
+
+    background: linear-gradient(135deg, #1e2a3a 0%, #0f1922 100%);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.8);
+    border: 1px solid rgba(41,128,185,0.2);
+}
+
+.phaze-header {
+    background: #111;
+    padding: 15px;
+    color: #fff;
+    font-size: 22px;
+}
+
+.menu-title-bar {
+    background: #203a43;
+    padding: 10px;
+    color: #fff;
+}
+
+.menu-items {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.menu-item {
+    padding: 12px;
+    color: #fff;
+    border-bottom: 1px solid #333;
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    background: #2980b9;
+}
+
+/* ❌ نخفي الهنت */
+.key-hint {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div id="phazeMenu" class="phaze-menu">
+    <div class="phaze-header">Phaze</div>
+
+    <div class="menu-title-bar">
+        Main menu
+    </div>
+
+    <div class="menu-items">
+        <div class="menu-item">Player</div>
+        <div class="menu-item">Server</div>
+        <div class="menu-item">Weapon</div>
+        <div class="menu-item">Combat</div>
+        <div class="menu-item">Vehicle</div>
+        <div class="menu-item">Visual</div>
+        <div class="menu-item">Misc</div>
+        <div class="menu-item">Settings</div>
+    </div>
+</div>
+
+</body>
+</html>
